@@ -1,0 +1,8 @@
+# Words that must never appear in any entry, profile or recommendation.
+# One term per line, case-insensitive. Lines starting with # are comments.
+# Put client names, internal hostnames, product code names, company domains here.
+# `kb.py lint` fails if any file contains one of them.
+#
+# Example (delete these two lines and add your own):
+# acme-corp
+# internal.example.com
